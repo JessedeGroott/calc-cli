@@ -1,0 +1,15 @@
+{
+  "name": "calc-cli",
+  "version": "1.0.0",
+  "description": "Simple CLI calculator",
+  "main": "src/cli.js",
+  "scripts": {
+    "test": "jest --colors"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
